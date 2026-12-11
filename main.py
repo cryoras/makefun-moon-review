@@ -1,0 +1,15 @@
+"""Write the Moon's one-line review to the scorer output directory."""
+
+from pathlib import Path
+
+ENTRY = "I pull their oceans every day. Cover the Sun for two minutes and suddenly I'm worth going outside for."
+
+
+def main():
+    output_dir = Path("/output")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
