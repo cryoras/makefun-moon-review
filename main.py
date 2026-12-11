@@ -2,6 +2,9 @@
 
 from pathlib import Path
 
+# Daily tides and a brief solar eclipse give the Moon concrete observations.
+# The sting is that people only go outside for the rare spectacle.
+# Two short sentences keep the contrast sharp and the word count lean.
 ENTRY = "I pull their oceans every day. Cover the Sun for two minutes and suddenly I'm worth going outside for."
 
 
